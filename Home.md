@@ -4,3 +4,4 @@ http://lxr.free-electrons.com/ident?i=pci_enable_msi
 
 
 http://lxr.free-electrons.com/ident?i=devm_request_irq
+http://lxr.free-electrons.com/ident?i=request_threaded_irq
