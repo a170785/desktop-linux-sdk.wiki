@@ -1,3 +1,9 @@
+
+https://wiki.archlinux.org/index.php/SSD_Benchmarking
+
+
+http://rus-linux.net/MyLDP/consol/test-usb-drives.html
+
 http://lxr.free-electrons.com/source/drivers/char/xillybus/xillybus_pcie.c#L182
 
 
