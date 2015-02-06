@@ -1,3 +1,7 @@
+http://help.ubuntu.ru/wiki/cоздание_своего_дистрибутива_linux
+
+
+
 https://gist.github.com/koelling/ef9b2b9d0be6d6dbab63
 
 http://www.3dnews.ru/908739
