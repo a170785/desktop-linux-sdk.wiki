@@ -1,5 +1,8 @@
 http://help.ubuntu.ru/wiki/cоздание_своего_дистрибутива_linux
 
+
+http://rtsc.eclipse.org/cdoc-tip/xdc/runtime/System.html
+
 http://rus-linux.net/nlib.php?name=/MyLDP/admin/backup/Remastersys-klonirovanie-Ubuntu.html
 
 https://gist.github.com/koelling/ef9b2b9d0be6d6dbab63
