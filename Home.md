@@ -1,5 +1,7 @@
 http://help.ubuntu.ru/wiki/cоздание_своего_дистрибутива_linux
 
+http://ostapbenderx.narod.ru/Index/12/1224.htm
+http://www.energomera.ru/documentations/ce301_ce303_instruction_on_prog.pdf
 
 http://rtsc.eclipse.org/cdoc-tip/xdc/runtime/System.html
 
