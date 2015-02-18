@@ -3,6 +3,7 @@ http://help.ubuntu.ru/wiki/cоздание_своего_дистрибутива
 
 http://www.gigabyte.ru/products/page/mb/ga-z97x-slirev_10/overview/
 
+http://www.gigabyte.com/products/product-page.aspx?pid=4600#ov
 
 http://www.macdigger.ru/macall/kak-ustanovit-mac-os-x-snow-leopard-pod-windows-v-virtualbox-7-v.html
 http://ostapbenderx.narod.ru/Index/12/1224.htm
