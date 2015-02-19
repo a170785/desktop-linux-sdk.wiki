@@ -1,3 +1,6 @@
+http://rutracker.org/forum/viewtopic.php?t=4851110&start=30
+
+
 http://help.ubuntu.ru/wiki/cоздание_своего_дистрибутива_linux
 
 
