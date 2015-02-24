@@ -1,6 +1,9 @@
 http://rutracker.org/forum/viewtopic.php?t=4851110&start=30
 
 
+http://m.youtube.com/watch?v=WDAxrVzBTmM
+
+
 http://appstudio.org/articles/ustanovka-mac-os-x-na-pc-chast-12-hakintosh-v-virt.html
 
 http://help.ubuntu.ru/wiki/cоздание_своего_дистрибутива_linux
