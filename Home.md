@@ -1,46 +1,32 @@
+MAC:
+http://www.fatcatsoftware.com/plisteditpro/
+https://applelife.ru/threads/p8z77-m-v.37717/
 http://rutracker.org/forum/viewtopic.php?t=4851110&start=30
+http://appstudio.org/articles/ustanovka-mac-os-x-na-pc-chast-12-hakintosh-v-virt.html
+http://www.macdigger.ru/macall/kak-ustanovit-mac-os-x-snow-leopard-pod-windows-v-virtualbox-7-v.html
 
-
+VM:
 http://m.youtube.com/watch?v=WDAxrVzBTmM
 
 
-http://appstudio.org/articles/ustanovka-mac-os-x-na-pc-chast-12-hakintosh-v-virt.html
-
+UBUNTU:
 http://help.ubuntu.ru/wiki/cоздание_своего_дистрибутива_linux
 
-
+XZ:
 http://www.gigabyte.ru/products/page/mb/ga-z97x-slirev_10/overview/
-
 http://www.gigabyte.com/products/product-page.aspx?pid=4600#ov
-
-http://www.macdigger.ru/macall/kak-ustanovit-mac-os-x-snow-leopard-pod-windows-v-virtualbox-7-v.html
 http://ostapbenderx.narod.ru/Index/12/1224.htm
 http://www.energomera.ru/documentations/ce301_ce303_instruction_on_prog.pdf
-
 http://rtsc.eclipse.org/cdoc-tip/xdc/runtime/System.html
-
 http://rus-linux.net/nlib.php?name=/MyLDP/admin/backup/Remastersys-klonirovanie-Ubuntu.html
-
 https://gist.github.com/koelling/ef9b2b9d0be6d6dbab63
-
 http://www.3dnews.ru/908739
-
 https://wiki.archlinux.org/index.php/SSD_Benchmarking
-
-
 http://rus-linux.net/MyLDP/consol/test-usb-drives.html
-
 http://lxr.free-electrons.com/source/drivers/char/xillybus/xillybus_pcie.c#L182
-
-
-
 http://stackoverflow.com/questions/6237266/difference-between-request-irq-and-interrupt
-
 http://lxr.free-electrons.com/source/drivers/media/pci/ddbridge/ddbridge-core.c?v=3.11#L1597
-
 http://lxr.free-electrons.com/ident?i=pci_enable_msi
-
-
 http://lxr.free-electrons.com/ident?i=devm_request_irq
 
 
