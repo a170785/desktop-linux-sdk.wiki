@@ -1,9 +1,15 @@
 MAC:
 http://www.fatcatsoftware.com/plisteditpro/
+
 https://applelife.ru/threads/p8z77-m-v.37717/
+
 http://rutracker.org/forum/viewtopic.php?t=4851110&start=30
+
 http://appstudio.org/articles/ustanovka-mac-os-x-na-pc-chast-12-hakintosh-v-virt.html
+
 http://www.macdigger.ru/macall/kak-ustanovit-mac-os-x-snow-leopard-pod-windows-v-virtualbox-7-v.html
+
+http://konstantin.in/page/ustanovka-mac-os-x-yosemite-na-pc
 
 VM:
 http://m.youtube.com/watch?v=WDAxrVzBTmM
