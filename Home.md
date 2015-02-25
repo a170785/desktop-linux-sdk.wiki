@@ -1,4 +1,9 @@
 MAC:
+
+https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh
+
+https://applelife.ru/threads/asus-x550vc-i-asus-x550cc.41752/
+
 http://www.fatcatsoftware.com/plisteditpro/
 
 https://applelife.ru/threads/p8z77-m-v.37717/
