@@ -1,5 +1,9 @@
 MAC:
 
+
+http://4pda.ru/forum/index.php?showtopic=84979&st=580
+
+
 https://github.com/RanbirAulakh/Asus-Q501LA-Hackintosh
 
 https://applelife.ru/threads/asus-x550vc-i-asus-x550cc.41752/
