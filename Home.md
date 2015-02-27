@@ -1,6 +1,8 @@
 MAC:
 
 
+https://github.com/RehabMan
+
 http://4pda.ru/forum/index.php?showtopic=84979&st=580
 
 
