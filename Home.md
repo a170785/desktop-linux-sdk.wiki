@@ -11,6 +11,7 @@ https://github.com/grpc/grpc
 https://github.com/layerhq/Atlas-iOS
 
 
+http://cgit.freedesktop.org/libqmi/
 
 
 MAC:
