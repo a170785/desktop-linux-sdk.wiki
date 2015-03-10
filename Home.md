@@ -1,4 +1,8 @@
 
+
+https://wiki.openjdk.java.net/display/OpenJFX/OpenJFX+on+the+Raspberry+Pi
+
+
 http://www.telit.com/products/product-service-selector/product-service-selector/show/product/le910-series-1/
 
 
