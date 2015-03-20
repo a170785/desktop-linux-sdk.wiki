@@ -2,6 +2,11 @@
 http://unix.stackexchange.com/questions/110716/understand-the-route-table
 
 
+
+
+http://unix.stackexchange.com/questions/65229/2-ip-ranges-1-nic-or-why-does-one-ip-range-follow-default-route-before-local-r?rq=1
+
+
 https://wiki.openjdk.java.net/display/OpenJFX/OpenJFX+on+the+Raspberry+Pi
 
 
