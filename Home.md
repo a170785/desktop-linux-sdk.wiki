@@ -4,6 +4,10 @@ http://unix.stackexchange.com/questions/110716/understand-the-route-table
 
 
 
+https://kindlund.wordpress.com/2007/11/19/configuring-multiple-default-routes-in-linux/
+
+
+
 http://unix.stackexchange.com/questions/65229/2-ip-ranges-1-nic-or-why-does-one-ip-range-follow-default-route-before-local-r?rq=1
 
 
