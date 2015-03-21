@@ -2,7 +2,7 @@
 http://unix.stackexchange.com/questions/110716/understand-the-route-table
 
 
-
+http://habrahabr.ru/post/108690/
 
 https://kindlund.wordpress.com/2007/11/19/configuring-multiple-default-routes-in-linux/
 
