@@ -1,4 +1,6 @@
 
+https://wiki.gentoo.org/wiki/Home_Router/ru
+
 http://unix.stackexchange.com/questions/110716/understand-the-route-table
 
 
