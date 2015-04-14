@@ -1,3 +1,4 @@
+http://www.armadeus.com/wiki/index.php?title=UsingSyslog
 
 https://wiki.gentoo.org/wiki/Home_Router/ru
 
