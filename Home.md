@@ -1,6 +1,10 @@
 
 https://xakep.ru/2011/01/10/55552/
 
+
+http://habrahabr.ru/post/43293/
+
+
 http://www.armadeus.com/wiki/index.php?title=UsingSyslog
 
 https://wiki.gentoo.org/wiki/Home_Router/ru
