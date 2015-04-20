@@ -1,4 +1,8 @@
 
+
+
+http://michieldemey.be/blog/network-discovery-using-udp-broadcast/
+
 https://xakep.ru/2011/01/10/55552/
 
 
