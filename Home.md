@@ -1,5 +1,9 @@
 https://github.com/webOS-ports/ofono/blob/master/plugins/telit.c
 
+http://www.microchip.ua/simcom/SIM900x/AppNotes%20-%20raznoe/SMS%20in%20Pdu%20mode.pdf
+
+
+
 
 http://commons.apache.org/proper/
 
