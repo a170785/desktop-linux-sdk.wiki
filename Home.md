@@ -5,6 +5,10 @@ http://www.microchip.ua/simcom/SIM900x/AppNotes%20-%20raznoe/SMS%20in%20Pdu%20mo
 
 
 
+http://blog.lw-studio.ru/2012/05/otpravka-russkix-sms-posredstvom-at-komand-primer-na-java/
+
+
+
 http://commons.apache.org/proper/
 
 http://michieldemey.be/blog/network-discovery-using-udp-broadcast/
