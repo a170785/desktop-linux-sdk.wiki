@@ -4,6 +4,12 @@ http://www.microchip.ua/simcom/SIM900x/AppNotes%20-%20raznoe/SMS%20in%20Pdu%20mo
 
 
 
+http://grepcode.com/file/repository.grepcode.com/java/ext/com.google.android/android/4.2_r1/com/android/internal/telephony/GsmAlphabet.java?av=f
+
+
+
+
+
 
 http://blog.lw-studio.ru/2012/05/otpravka-russkix-sms-posredstvom-at-komand-primer-na-java/
 
