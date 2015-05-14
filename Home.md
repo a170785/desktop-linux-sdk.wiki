@@ -1,5 +1,13 @@
 https://github.com/webOS-ports/ofono/blob/master/plugins/telit.c
 
+
+
+
+http://lxr.free-electrons.com/source/drivers/video/fbdev/pvr2fb.c#L764
+
+
+
+
 http://www.microchip.ua/simcom/SIM900x/AppNotes%20-%20raznoe/SMS%20in%20Pdu%20mode.pdf
 
 
