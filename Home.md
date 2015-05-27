@@ -4,6 +4,9 @@ Kasumi:
 
 http://www.qtc.jp/3GPP/Specs/35203-900.pdf
 
+http://www.freescale.com/files/dsp/doc/app_note/AN2837.pdf
+
+
 
 
 
