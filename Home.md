@@ -1,3 +1,12 @@
+
+
+Kasumi:
+
+http://www.qtc.jp/3GPP/Specs/35203-900.pdf
+
+
+
+
 https://github.com/webOS-ports/ofono/blob/master/plugins/telit.c
 
 
