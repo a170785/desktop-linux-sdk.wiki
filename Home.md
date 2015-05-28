@@ -1,5 +1,10 @@
 
 
+
+https://support.criticallink.com/redmine/projects/armc8-platforms/wiki/UBIFS_Nand_Boot
+
+
+
 Kasumi:
 
 http://www.qtc.jp/3GPP/Specs/35203-900.pdf
